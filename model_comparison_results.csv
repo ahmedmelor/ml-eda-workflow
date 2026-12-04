@@ -1,0 +1,7 @@
+Dataset,Model,Accuracy,Precision,Recall,F1-Score,Best CV F1,Best Parameters
+Electrical Grid,Logistic Regression,0.8195,0.8396436525612472,0.8863636363636364,0.8623713305375524,0.8567318773523006,"{'classifier__C': 0.1, 'classifier__class_weight': None}"
+Electrical Grid,Decision Tree,0.8515,0.8803418803418803,0.8879310344827587,0.8841201716738197,0.878974495771141,"{'classifier__class_weight': None, 'classifier__max_depth': 10, 'classifier__min_samples_split': 2}"
+Electrical Grid,Random Forest,0.929,0.9288956127080181,0.9623824451410659,0.945342571208622,0.937568244119268,"{'classifier__class_weight': None, 'classifier__max_depth': None, 'classifier__min_samples_leaf': 1, 'classifier__n_estimators': 200}"
+Online Shoppers,Logistic Regression,0.8525194592380172,0.5189655172413793,0.7879581151832461,0.6257796257796258,0.6165684340866552,"{'classifier__C': 0.1, 'classifier__class_weight': 'balanced'}"
+Online Shoppers,Decision Tree,0.902498975829578,0.7068965517241379,0.643979057591623,0.673972602739726,0.6419459657635609,"{'classifier__class_weight': None, 'classifier__max_depth': 5, 'classifier__min_samples_split': 2}"
+Online Shoppers,Random Forest,0.8988119623105285,0.6829268292682927,0.6596858638743456,0.6711051930758988,0.6803821692624246,"{'classifier__class_weight': 'balanced', 'classifier__max_depth': None, 'classifier__min_samples_leaf': 2, 'classifier__n_estimators': 100}"
